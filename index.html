@@ -1,9 +1,9 @@
+
 <!doctype html>
 <html lang="th">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <!-- ไม่มีไอคอนของเว็บ กำหนดค่าว่างไว้เพื่อไม่ให้ Browser ขอ favicon.ico -->
     <link rel="icon" href="data:," />
     <title>ระบบยืม-คืนอุปกรณ์</title>
     <link rel="stylesheet" href="/style.css" />
@@ -12,20 +12,23 @@
     <main>
       <h1>ระบบยืม-คืนอุปกรณ์</h1>
 
-      <!-- CP4: เปลี่ยน ... เป็นชื่อของตัวเอง (ไม่ต้องใส่รหัสนักศึกษา) -->
       <p id="developer">ผู้พัฒนา: ธีรวัฒน์ โพธิ์สาวัง</p>
 
       <p id="summary">กำลังโหลดข้อมูล</p>
 
-      <!-- CP5: รายการอุปกรณ์จะแสดงในกล่องนี้ -->
       <ul id="equipment-list"></ul>
+
       <h2>กติกาการยืม</h2>
-  <ol>
-  <li>ยืมได้ครั้งละ 3 วัน</li>
-  <li>คืนตรงเวลา</li>
-  <li>ดูแลอุปกรณ์ให้อยู่ในสภาพดี</li>
-  </ol>
+      <ol>
+        <li>ยืมได้ครั้งละ 3 วัน</li>
+        <li>คืนตรงเวลา</li>
+        <li>ดูแลอุปกรณ์ให้อยู่ในสภาพดี</li>
+      </ol>
+
+      <p id="greeting"></p>
     </main>
+
     <script type="module" src="/main.js"></script>
+    <script type="module" src="/hw1.js"></script>
   </body>
 </html>
